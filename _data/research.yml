@@ -241,6 +241,39 @@ sections:
           of Mental Accounting*, and *Two-stage Budgeting Under Mental
           Accounting*.
 
+      - title: Measuring Inequality with Consumption Time
+        year: 2025
+        working_paper: /papers/measuring_inequality-10_6_2025.pdf
+        abstract: >-
+          I construct and estimate a model of joint market consumption and
+          off-market time use decisions that allows for heterogeneous
+          complementarities between off-market time and market purchases
+          jointly used in different off-market activities. The model yields
+          both cost-of-living and welfare summary statistics which quantify
+          household dispersion. When accounting for rich preference
+          heterogeneity across consumption activities, dispersion in
+          welfare-based compensating variation is significantly less than wage
+          or expenditure dispersion, but under this measure society is
+          becoming increasingly unequal at almost double the rate implied by
+          wages and spending. Policy implications for the progressivity of
+          labor-income taxes at reducing inequality are addressed.
+        talks:
+          2026: University of the Thai Chamber of Commerce
+          2025: Indiana University (Economics); UNC, Charlotte
+          2024: >-
+            SAEe, Palma de Mallorca, Spain; SEA Meetings, Washington D.C.;
+            University of California, Irvine; FRB, Cleveland; SED, Barcelona
+          2023: >-
+            University of Warwick, UK; FRB, Philadelphia; University of
+            Connecticut; Federal Reserve Board of Governors; FRB, St. Louis;
+            The Australian National University
+          2022: >-
+            Williams College; Southern Methodist University; Stony Brook
+            University (SUNY); Midwest Macro, Logan, UT
+        links:
+          - label: ATUS/CEX/NIPA classification crosswalk
+            url: https://docs.google.com/spreadsheets/d/1dNVbu62PzijdbDSNQw83ANvSkJH3Z4zg/edit?usp=share_link&ouid=103864238705331262948&rtpof=true&sd=true
+
       - title: Structural Change with Time to Consume
         coauthors: [W.L. Bednar]
         status: Revise and Resubmit
@@ -287,38 +320,6 @@ sections:
         coauthors: [Eungsik Kim, Stephen Spear]
         status: Preparing for Invited Submission to Special Issue of Macroeconomic Dynamics
         year: 2026
-
-      - title: Measuring Inequality with Consumption Time
-        year: 2025
-        abstract: >-
-          I construct and estimate a model of joint market consumption and
-          off-market time use decisions that allows for heterogeneous
-          complementarities between off-market time and market purchases
-          jointly used in different off-market activities. The model yields
-          both cost-of-living and welfare summary statistics which quantify
-          household dispersion. When accounting for rich preference
-          heterogeneity across consumption activities, dispersion in
-          welfare-based compensating variation is significantly less than wage
-          or expenditure dispersion, but under this measure society is
-          becoming increasingly unequal at almost double the rate implied by
-          wages and spending. Policy implications for the progressivity of
-          labor-income taxes at reducing inequality are addressed.
-        talks:
-          2026: University of the Thai Chamber of Commerce
-          2025: Indiana University (Economics); UNC, Charlotte
-          2024: >-
-            SAEe, Palma de Mallorca, Spain; SEA Meetings, Washington D.C.;
-            University of California, Irvine; FRB, Cleveland; SED, Barcelona
-          2023: >-
-            University of Warwick, UK; FRB, Philadelphia; University of
-            Connecticut; Federal Reserve Board of Governors; FRB, St. Louis;
-            The Australian National University
-          2022: >-
-            Williams College; Southern Methodist University; Stony Brook
-            University (SUNY); Midwest Macro, Logan, UT
-        links:
-          - label: ATUS/CEX/NIPA classification crosswalk
-            url: https://docs.google.com/spreadsheets/d/1dNVbu62PzijdbDSNQw83ANvSkJH3Z4zg/edit?usp=share_link&ouid=103864238705331262948&rtpof=true&sd=true
 
       - title: One Production Function
         coauthors: [Ákos Valentinyi]
