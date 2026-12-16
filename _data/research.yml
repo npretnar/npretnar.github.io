@@ -25,7 +25,7 @@
 # drop-down until the visitor expands the paper.
 
 upcoming: >-
-  The Chinese University of Hong Kong, Shenzhen; GRIPS, Tokyo; Emory University
+  Emory University
 
 sections:
   - title: Publications and Accepted Papers
@@ -91,13 +91,13 @@ sections:
   - title: New Work (incl. R&R's)
     id: new-work
     papers:
-      - title: Retirement Financing and Social Security Solvency in General Equilibrium
+      - title: Social Security Solvency in General Equilibrium
         coauthors: [Kathleen McKiernan, Santiago Lisa]
         status: Presenting
         year: 2026
         talks: 
           2026: >-
-            LACEA, Lima, Peru
+            The Chinese University of Hong Kong, Shenzhen; GRIPS, Tokyo; LACEA, Lima, Peru
 
       - title: "Aging and Structural Change: Cost Disease in the Care Sector"
         coauthors: [Finn Kydland, Tonya Kydland]
